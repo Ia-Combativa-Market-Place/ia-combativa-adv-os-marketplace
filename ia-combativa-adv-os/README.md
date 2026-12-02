@@ -72,7 +72,7 @@ Escapes session-only: `/corte off`, `/memory-evolver off`, `/cowork-sync --mute`
 # Clone em path fora de sync folder (iCloud/Dropbox/OneDrive)
 mkdir -p ~/dev/plugins
 cd ~/dev/plugins
-git clone https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS.git
+git clone https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS.git
 
 # No Claude Code:
 /plugin install ~/dev/plugins/Plugin-Ia-Combativa-Adv-OS
@@ -113,7 +113,7 @@ A **Mentoria Ia Combativa** capacita advogados brasileiros a estruturar e operar
 
 **Criador da mentoria e autor deste plugin:** Luis Sbroggio.
 
-**Saiba mais:** [@luissbroggio](https://github.com/sbroggioadv) no GitHub.
+**Saiba mais:** [@luissbroggio](https://github.com/luissbroggio) no GitHub.
 
 ---
 

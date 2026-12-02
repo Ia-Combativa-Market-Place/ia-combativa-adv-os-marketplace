@@ -21,21 +21,21 @@ Escolha um path **fora** de pastas sincronizadas (iCloud, OneDrive, Dropbox, Goo
 ```bash
 mkdir -p ~/dev/plugins
 cd ~/dev/plugins
-git clone https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS.git
+git clone https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS.git
 ```
 
 **macOS:**
 ```bash
 mkdir -p ~/dev/plugins
 cd ~/dev/plugins
-git clone https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS.git
+git clone https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS.git
 ```
 
 **Linux:**
 ```bash
 mkdir -p ~/dev/plugins
 cd ~/dev/plugins
-git clone https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS.git
+git clone https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS.git
 ```
 
 ---

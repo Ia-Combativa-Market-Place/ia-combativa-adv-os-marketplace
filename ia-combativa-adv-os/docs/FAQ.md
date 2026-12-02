@@ -117,4 +117,4 @@ R: Verifique keywords no frontmatter da skill. Tente ser mais explicito no promp
 R: Suprema Corte adiciona validacoes. Pra rascunhos rapidos, use `--quick`. Se o lento e algo diferente, rode `/cowork-doctor` — ele mede tempo de hooks e alerta se passar de 500ms.
 
 **P: Quero reportar bug**
-R: Abrir issue em https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS/issues (se acesso) ou contactar a mentoria.
+R: Abrir issue em https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS/issues (se acesso) ou contactar a mentoria.

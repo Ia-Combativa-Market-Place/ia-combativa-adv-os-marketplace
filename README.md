@@ -37,7 +37,7 @@ Marketplace oficial do plugin **IA Combativa Adv-OS** para Claude Code / Cowork.
 3. Escolha **"Adicionar marketplace"**
 4. Cole a URL deste repositório:
    ```
-   https://github.com/sbroggioadv/ia-combativa-adv-os-marketplace
+   https://github.com/Ia-Combativa-Market-Place/ia-combativa-adv-os-marketplace
    ```
 5. Clique em **Sincronizar**
 6. O plugin aparecerá em **"Pessoal → Uploads locais"** — clique em **Instalar**
@@ -49,7 +49,7 @@ Após instalado, no Claude Code rode `/start` pra iniciar o onboarding interativ
 ## 🧰 Como instalar via CLI
 
 ```bash
-claude plugin marketplace add https://github.com/sbroggioadv/ia-combativa-adv-os-marketplace
+claude plugin marketplace add https://github.com/Ia-Combativa-Market-Place/ia-combativa-adv-os-marketplace
 claude plugin install ia-combativa-adv-os@ia-combativa-adv-os-marketplace
 ```
 
@@ -87,13 +87,13 @@ Uso licenciado mediante aquisição — ver [`LICENSE`](./LICENSE). As cópias o
 Plugin parte da família **Adv-OS** — sistema operacional jurídico modular distribuído via marketplace público:
 
 - `ia-combativa-adv-os` (você está aqui)
-- `marketing-adv-os` · https://github.com/sbroggioadv/marketing-adv-os-marketplace
-- `previdenciario-adv-os` · https://github.com/sbroggioadv/previdenciario-adv-os-marketplace
-- `trabalhista-adv-os` · https://github.com/sbroggioadv/trabalhista-adv-os-marketplace
-- `tributario-societario-adv-os` · https://github.com/sbroggioadv/tributario-societario-adv-os-marketplace
-- `auditoria-contabil-os` · https://github.com/sbroggioadv/auditoria-contabil-os-marketplace
-- `licitacoes-adv-os` · https://github.com/sbroggioadv/licitacoes-adv-os-marketplace
-- `direito-medico-adv-os` · https://github.com/sbroggioadv/direito-medico-adv-os-marketplace
+- `marketing-adv-os` · https://github.com/Ia-Combativa-Market-Place/marketing-adv-os-marketplace
+- `previdenciario-adv-os` · https://github.com/Ia-Combativa-Market-Place/previdenciario-adv-os-marketplace
+- `trabalhista-adv-os` · https://github.com/Ia-Combativa-Market-Place/trabalhista-adv-os-marketplace
+- `tributario-societario-adv-os` · https://github.com/Ia-Combativa-Market-Place/tributario-societario-adv-os-marketplace
+- `auditoria-contabil-os` · https://github.com/Ia-Combativa-Market-Place/auditoria-contabil-os-marketplace
+- `licitacoes-adv-os` · https://github.com/Ia-Combativa-Market-Place/licitacoes-adv-os-marketplace
+- `direito-medico-adv-os` · https://github.com/Ia-Combativa-Market-Place/direito-medico-adv-os-marketplace
 
 ---
 

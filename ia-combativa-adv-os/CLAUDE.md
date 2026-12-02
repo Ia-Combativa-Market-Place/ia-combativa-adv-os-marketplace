@@ -10,7 +10,7 @@
 - **Slug:** `ia-combativa-adv-os`
 - **Tipo:** plugin oficial do Claude Code (`.claude-plugin/plugin.json`)
 - **Audiência:** advogados que estão começando a usar IA na advocacia
-- **Repo:** https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS
+- **Repo:** https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS
 
 ---
 
@@ -41,7 +41,7 @@ chmod +x audit/audit-script.sh
 
 Catálogo completo de termos proibidos: `audit/forbidden-terms.json`.
 
-**Exceção única:** URLs do GitHub (`https://github.com/sbroggioadv/Plugin-Ia-Combativa-Adv-OS`) são permitidas — workspace de publicação. Nome do org no path é **infraestrutura**, não conteúdo.
+**Exceção única:** URLs do GitHub (`https://github.com/luissbroggio/Plugin-Ia-Combativa-Adv-OS`) são permitidas — workspace de publicação. Nome do org no path é **infraestrutura**, não conteúdo.
 
 ---
 
